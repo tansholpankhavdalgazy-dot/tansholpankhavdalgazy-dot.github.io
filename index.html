@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COSMOS | Introduction to Astronomy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Шапка сайта -->
+<header>
+    <div class="logo">✦ COSMOS</div>
+    <nav id="menu">
+        <a href="#home">Home</a>
+        <a href="#planets">Planets</a>
+        <a href="#table-section">Table</a>
+        <a href="#media">Video &amp; Audio</a>
+        <a href="#analysis">Analysis &amp; Facts</a>
+        <a href="#ai-section">AstroBot &amp; NASA</a>
+        <a href="#sources">Sources</a>
+        <a href="#about">About</a>
+    </nav>
+    <button id="music-btn" class="music-btn" type="button">🎵 Music: Off</button>
+</header>
+
+<!-- Главный экран -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="subtitle">INTRODUCTION TO ASTRONOMY</p>
+        <h1>Explore the<br><span>Universe</span></h1>
+        <p>
+            Discover planets, stars and galaxies.
+            A simple guide to our Solar System and space exploration.
+        </p>
+        <a href="#planets" class="button">Explore Planets →</a>
+    </div>
+</section>
+
+<!-- Карточки 8 планет -->
+<section class="planets" id="planets">
+    <p class="subtitle">OUR SOLAR SYSTEM</p>
+    <h2>Meet the Planets</h2>
+
+    <div class="planet-grid">
+        <div class="planet-card">
+            <img src="mercury.PNG" alt="Mercury">
+            <h3>Mercury</h3>
+            <p>The smallest planet and closest to the Sun.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="venus.PNG" alt="Venus">
+            <h3>Venus</h3>
+            <p>The hottest planet in our Solar System.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="earth.PNG" alt="Earth">
+            <h3>Earth</h3>
+            <p>Our home planet, full of life and water.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="mars.PNG" alt="Mars">
+            <h3>Mars</h3>
+            <p>Known as the Red Planet.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="jupiter.PNG" alt="Jupiter">
+            <h3>Jupiter</h3>
+            <p>The largest planet in the Solar System.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="saturn.PNG" alt="Saturn">
+            <h3>Saturn</h3>
+            <p>Famous for its beautiful rings.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="uranus.PNG" alt="Uranus">
+            <h3>Uranus</h3>
+            <p>An ice giant that rotates on its side.</p>
+        </div>
+
+        <div class="planet-card">
+            <img src="neptune.PNG" alt="Neptune">
+            <h3>Neptune</h3>
+            <p>A distant planet with powerful winds.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Простая таблица с поиском и фильтром -->
+<section class="table-section" id="table-section">
+    <p class="subtitle">PLANETARY DATA</p>
+    <h2>Planets Table</h2>
+
+    <div class="controls">
+        <input type="text" id="search-input" placeholder="Search planet...">
+        <select id="type-filter">
+            <option value="all">All types</option>
+            <option value="Terrestrial">Terrestrial</option>
+            <option value="Gas Giant">Gas Giant</option>
+            <option value="Ice Giant">Ice Giant</option>
+        </select>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Planet</th>
+                <th>Type</th>
+                <th>Avg. Temp</th>
+                <th>Day Length</th>
+                <th>Short Fact</th>
+            </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+    </table>
+</section>
+
+<!-- Видео и музыка -->
+<section class="media-section" id="media">
+    <p class="subtitle">VIDEO &amp; SOUND</p>
+    <h2>Discover &amp; Listen to the Universe</h2>
+
+    <video controls>
+        <source src="space.MP4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+    <div>
+        <audio id="bg-audio" controls loop>
+            <source src="sound.mp3.mpeg" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+    </div>
+</section>
+
+<!-- Аналитический текст и интересные факты -->
+<section class="analysis-section" id="analysis">
+    <p class="subtitle">ANALYTICAL TEXT</p>
+    <h2>Space Exploration: Benefits, Challenges, and the Future of Humanity</h2>
+
+    <div class="box">
+        <p>
+            Space exploration is one of the most important scientific activities of modern humanity.
+            Since the first space missions, people have been trying to understand the universe, discover
+            new planets, and learn more about the origins of our Solar System. Today, space exploration
+            is not only about scientific discoveries but also about technological development, international
+            cooperation, and the future of human civilization.
+        </p>
+        <p>
+            One of the main benefits of space exploration is the development of new technologies. Space
+            research has contributed to improvements in satellite communication, navigation systems, weather
+            forecasting, and Earth observation. These technologies are used in everyday life and help people
+            communicate, travel, and understand environmental changes. This demonstrates that space exploration
+            can provide practical benefits not only to scientists but also to society as a whole.
+        </p>
+        <p>
+            Another important aspect is the study of other planets and the search for life beyond Earth.
+            Scientists explore Mars, distant exoplanets, and other celestial objects to understand whether
+            conditions for life exist elsewhere in the universe. These studies also help researchers learn
+            more about Earth’s atmosphere, climate, and geological history. By comparing our planet with
+            other worlds, scientists can better understand how Earth developed and why it is suitable for life.
+        </p>
+        <p>
+            However, space exploration also has several challenges. Space missions require large financial
+            investments, advanced technologies, and years of preparation. Some people argue that these
+            resources should be used to solve urgent problems on Earth, such as poverty, environmental
+            pollution, and access to healthcare. In addition, space activities create risks, including space
+            debris and the possibility of contaminating other planets during exploration. Therefore, scientific
+            progress must be balanced with responsible decision-making.
+        </p>
+        <p>
+            Despite these challenges, space exploration remains valuable because it expands human knowledge
+            and encourages innovation. It also inspires future generations to study science, engineering, and
+            technology. The discoveries made today may help humanity develop new solutions to problems that we
+            cannot yet fully understand.
+        </p>
+        <p>
+            <strong>In conclusion</strong>, space exploration is more than the study of distant planets and stars.
+            It helps us improve technology, understand our own planet, and explore the possibilities of life beyond
+            Earth. Although it is expensive and complex, its long-term scientific and technological benefits make it
+            an important investment in humanity’s future. The key is to continue exploring space responsibly while
+            also addressing the needs of people on Earth.
+        </p>
+    </div>
+
+    <h3 class="small-title">Interesting Facts</h3>
+    <div id="facts-list" class="facts-grid"></div>
+</section>
+
+<!-- Чат-бот AstroBot + поиск на официальном сайте NASA -->
+<section class="ai-section" id="ai-section">
+    <p class="subtitle">AI ASSISTANT &amp; NASA SEARCH</p>
+    <h2>AstroBot &amp; Official NASA Source Search</h2>
+
+    <div class="box">
+        <div id="chat-box" class="chat-box">
+            <div class="bot-msg">
+                Hello, space explorer! My name is AstroBot. I am your friendly astronomy assistant. Ask me anything about space, planets, stars, and the universe. Let’s explore the cosmos together!
+            </div>
+        </div>
+
+        <div id="quick-questions" class="quick-questions"></div>
+
+        <form id="chat-form" class="chat-form">
+            <input type="text" id="chat-input" placeholder="Type a question or topic (for example: Mars, Saturn, black hole)..." required>
+            <button type="submit" class="button">Ask AstroBot</button>
+            <button type="button" id="nasa-search-btn" class="button nasa-btn">Search on NASA ↗</button>
+        </form>
+
+        <p class="nasa-note">
+            Tip: "Ask AstroBot" answers from our astronomy guide, and "Search on NASA ↗" opens the official NASA website with your topic.
+        </p>
+    </div>
+</section>
+
+<!-- Раздел ресурсов из вашего файла -->
+<section class="sources-section" id="sources">
+    <p class="subtitle">SOURCES</p>
+    <h2>Our Project Sources</h2>
+
+    <div class="box">
+        <ul class="sources-list">
+            <li><strong>Google Flow</strong> (Dec. 13, 22:30) — video generation[cite: 5].</li>
+            <li><strong>ChatGPT</strong> — generation of pictures[cite: 5].</li>
+            <li><strong>15 awe-inspiring space and astronomy discoveries | Royal Observatory</strong> — information about space[cite: 5].</li>
+            <li><strong>BBC Bitesize</strong> (<a href="https://www.bbc.co.uk/bitesize/articles/zkdbqp3" target="_blank">https://www.bbc.co.uk/bitesize/articles/zkdbqp3</a>) — information about space[cite: 5].</li>
+            <li><strong>Astronomy Facts 101</strong> (by Darsh, Medium) — information about space[cite: 5].</li>
+            <li><strong>Solar System: Facts — NASA Science</strong> (<a href="https://science.nasa.gov/solar-system/" target="_blank">https://science.nasa.gov/solar-system/</a>) — information about space[cite: 5].</li>
+            <li><strong>Suno</strong> — music[cite: 5].</li>
+        </ul>
+    </div>
+</section>
+
+<!-- О проекте и авторы -->
+<section class="about" id="about">
+    <p class="subtitle">ABOUT OUR PROJECT</p>
+    <h2>A Small Guide to a Huge Universe</h2>
+    <p>
+        This educational project introduces astronomy,
+        the Solar System and the fascinating world of space.
+        It helps students understand planets and discover
+        why space exploration matters to life on Earth.
+    </p>
+    <p class="creators">
+        Created by: Shevchenko Milana Alexandrovna &amp; Khavdalgazy Tansholpan
+    </p>
+</section>
+
+<footer>
+    <p>✦ COSMOS © 2026 | ICT Project</p>
+    <p>Authors: Shevchenko Milana Alexandrovna &amp; Khavdalgazy Tansholpan</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
